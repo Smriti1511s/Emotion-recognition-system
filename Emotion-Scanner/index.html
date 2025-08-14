@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EmoScan - A Face Emotion Detector</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Landing Page -->
+  <div class="landing-page" id="landingPage">
+    <header>
+      <img src="logo.png" alt="EmoScan Logo" class="logo" />
+      <h1>EmoScan</h1>
+      <p class="tagline">A Face Emotion Detector</p>
+    </header>
+    <section class="description">
+      <p>
+        Emotion Recognition System uses cutting-edge technology to analyze your facial expressions and reveal your emotions in real-time. 
+        It's a tool designed to enhance emotional intelligence, support mental health, and improve user engagement.
+      </p>
+    </section>
+    <section class="uses">
+      <h2>Key Uses</h2>
+      <ul>
+        <li><strong>For Paralyzed Individuals:</strong> Understand and communicate their emotional state.</li>
+        <li><strong>For Autistic People:</strong> Help recognize and express emotions effectively.</li>
+        <li><strong>In Therapy:</strong> Monitor emotions during counseling sessions.</li>
+        <li><strong>In Entertainment:</strong> Enhance interactive gaming and media experiences.</li>
+      </ul>
+    </section>
+    <button id="startEmotionDetection" class="action-button">Start Emotion Detection</button>
+  </div>
+
+  <!-- Chatbot Section for Food Suggestions -->
+  <div class="chatbot" id="chatbot">
+    <h3>Mood-Based Food Suggestions</h3>
+    <p>Feeling a certain way? Let me suggest something to eat!</p>
+    <input type="text" id="moodInput" placeholder="Type your mood (e.g., happy, sad)" />
+    <button id="getFoodSuggestion">Get Suggestion</button>
+    <p id="foodSuggestion" class="suggestion-output"></p>
+  </div>
+
+  <!-- Chatbot Section for Activity Suggestions -->
+  <div class="activity-chatbot hidden" id="activityChatbot">
+    <h3>Activity Suggestions Based on Your Emotion</h3>
+    <p>What activity should you do based on your current emotion?</p>
+    <p id="activitySuggestion" class="suggestion-output"></p>
+  </div>
+
+  <!-- Webcam Page -->
+  <div class="webcam-page hidden" id="webcamPage">
+    <header>
+      <h1>Your Emotion</h1>
+    </header>
+    <div class="video-container">
+      <video id="webcam" autoplay playsinline></video>
+      <canvas id="overlay"></canvas>
+    </div>
+    <p id="emotionOutput">Detected Emotion: <span id="emotion">None</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
